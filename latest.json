@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "mandatory": false,
+  "releaseDate": "2026-12-30",
+  "title": "RK DEX v1.0.0",
+  "downloadUrl": "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1.0.1/RK_DEX_v1.0.1_Setup.exe",
+  "sha256": "PUT_EXACT_SHA256_OF_SETUP_EXE_HERE",
+  "changelog": {
+    "added": [
+      "Automatic ad skip via RK DEX play-bar."
+    ],
+    "fixed": [
+      "YouTube Music active video ID probing and bot-check fallback."
+    ],
+    "updated": [
+      "Bundled yt-dlp and FFmpeg to latest stable builds."
+    ]
+  },
+  "attachments": [
+    {
+      "label": "Release preview screenshot",
+      "type": "image",
+      "url": "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1.0.1/preview.png"
+    },
+    {
+      "label": "Demo clip",
+      "type": "video",
+      "url": "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1.0.1/demo.mp4"
+    },
+    {
+      "label": "Full release guide (PDF)",
+      "type": "doc",
+      "url": "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1.0.1/release-notes.pdf"
+    }
+  ]
+}
